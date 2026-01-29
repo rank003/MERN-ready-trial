@@ -47,7 +47,7 @@ const Lead = mongoose.models.Lead || mongoose.model("Lead", LeadSchema);
 function normalizeUSPhone(input) {
   const raw = String(input || "").trim();
 
-  // Allow:
+  // Allow:git push --set-upstream origin main
   //  - +1XXXXXXXXXX (E.164)
   //  - 1XXXXXXXXXX
   //  - (XXX) XXX-XXXX / XXX-XXX-XXXX / XXX XXX XXXX
