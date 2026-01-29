@@ -1,0 +1,22 @@
+{
+  "name": "express-vercel-react-mongo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "workspaces": [
+    "client"
+  ],
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "node src/index.js",
+    "dev:client": "npm run dev -w client",
+    "build": "npm run build -w client && node scripts/copy-client-to-public.js",
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^4.19.2",
+    "mongoose": "^8.10.0"
+  }
+}
